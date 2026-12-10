@@ -24,16 +24,15 @@
 - **Một việc sẽ làm khác:** Ngay từ `guideline_v0.md` sẽ quy định kiểm đáy (`R-LQK-04`) ở mọi khoảng cách `50 m` và đối chiếu camera cho hộp nghi bụi cây (`R-LQK-02`) từ lượt tác giả/K1 thay vì dồn sang K2 (ở vòng 1, `10/10` lỗi E6 toàn nhóm bị lọt tới tận lượt 3).
 
 ## 5. Phiếu tự kiểm bài ảnh
-*Lưu ý: mỗi người tự điền sau khi làm `docs/lab/nhap-mon-day-24.html`.*
 
 | Ca | Kết luận của tôi | Dấu hiệu tôi nhìn thấy | Việc cần kiểm thêm hoặc hành động kế tiếp |
 | --- | --- | --- | --- |
-| Ảnh bãi xe · Hướng đầu | | | |
-| Sơ đồ · Đáy hộp | | | |
-| Sơ đồ · Kích thước và tâm | | | |
-| Ảnh Hội An | | | |
-| Lô A | | | |
-| Lô B | | | |
-| Lô C | | | |
+| Ảnh bãi xe · Hướng đầu | E1, hộp bị ngược đầu | Mũi tên của hộp chỉ về phía có đèn hậu đỏ, nghĩa là đang chỉ vào đuôi xe | Xoay hộp 180° ở view Top, không đổi tâm và kích thước; mở camera xem lại mũi tên đã chỉ về đầu xe chưa |
+| Sơ đồ · Đáy hộp | E2, hộp lơ lửng | Đáy hộp cách mặt đường một khoảng, bánh xe không chạm cạnh đáy | Hạ nguyên hộp ở view Side; nếu kéo riêng cạnh đáy thì hộp bị cao thêm |
+| Sơ đồ · Kích thước và tâm | Hộp giữa: E3, nới cạnh vì tâm đúng mà mép cắt vào thân xe. Hộp phải: E7, dời cả hộp vì kích thước đủ nhưng lệch tâm | Mép hộp giữa nằm trong thân xe; hộp phải lệch ra ngoài thân xe | Xe đen bị xe xanh che một phần, cần thêm góc nhìn khác và cụm điểm LiDAR cho phần bị che |
+| Ảnh Hội An | Pedestrian | Người đi bộ cạnh xe đạp, chân chạm đất, tay cầm tay lái, không ngồi trên yên | Nếu không thấy rõ chân hoặc yên thì ghi "chờ kiểm thêm" và tìm góc nhìn ngang |
+| Lô A | Release | 3/60 = 5 %, nằm trong ngưỡng; đủ frame đã quét, không có E5, không còn ca chờ | Ký giao lô |
+| Lô B | Rework | E5 đã xác minh: thiếu một người ở 22 m, trong 30 m nên tính là lỗi nặng | Thêm hộp, ghi vào nhật ký frame rồi kiểm lại cả lô |
+| Lô C | Hold | Có dấu hiệu bỏ sót vật nhưng chưa đủ bằng chứng | Ghi frame và vị trí nghi thiếu, xem thêm camera hoặc cụm điểm để chắc vật thuộc phạm vi gán rồi mới ký |
 
-Một điều tôi đổi hoặc vẫn còn phân vân sau khi tự đối chiếu:
+Một điều tôi đổi hoặc vẫn còn phân vân sau khi tự đối chiếu: ở ca kích thước và tâm, lúc đầu tôi định nới cạnh cho cả hai hộp. Sau khi đối chiếu tôi mới tách được: hộp nào tâm đúng mà cạnh cắt xe thì nới cạnh (E3), hộp nào đủ kích thước mà lệch thì dời cả hộp (E7). Tôi còn phân vân cách viết luật này trong guideline cho xe bị che một phần, vì khi đó khó biết cạnh nào là cạnh thật.
