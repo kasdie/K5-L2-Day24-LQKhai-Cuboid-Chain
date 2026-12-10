@@ -24,16 +24,15 @@
 - **Một việc sẽ làm khác:** Khi thêm vật thiếu ở lượt tác giả, sẽ kiểm luôn thuộc tính `occluded` (`R-LQK-01`) và đối chiếu camera hướng đầu (`R-LQK-03`) cho toàn bộ hộp `L3` trước khi bàn giao, vì vòng 2 vẫn còn `2/8` lỗi E8 nguồn T trên 2 Pedestrian mới thêm (`#3074`, `#3075`) và `2/8` lỗi E1 nặng (`#3025`, `#3070`).
 
 ## 5. Phiếu tự kiểm bài ảnh
-*Lưu ý: mỗi người tự điền sau khi làm `docs/lab/nhap-mon-day-24.html`.*
 
 | Ca | Kết luận của tôi | Dấu hiệu tôi nhìn thấy | Việc cần kiểm thêm hoặc hành động kế tiếp |
 | --- | --- | --- | --- |
-| Ảnh bãi xe · Hướng đầu | | | |
-| Sơ đồ · Đáy hộp | | | |
-| Sơ đồ · Kích thước và tâm | | | |
-| Ảnh Hội An | | | |
-| Lô A | | | |
-| Lô B | | | |
-| Lô C | | | |
+| Ảnh bãi xe · Hướng đầu | Ngược đầu (E1) | Hướng mũi tên trùng với phía có cụm đèn đỏ ở đuôi xe | Giữ tâm và kích thước, xoay 180° ở view Top, rồi đối chiếu lại ảnh camera |
+| Sơ đồ · Đáy hộp | Lơ lửng (E2) | Có khe hở giữa đáy hộp và chỗ bánh xe tiếp đất | Kéo cả hộp xuống ở view Side, không kéo riêng cạnh đáy để tránh làm hộp cao lên |
+| Sơ đồ · Kích thước và tâm | Hộp giữa là E3 (cần nới cạnh); hộp phải là E7 (cần dời cả hộp) | Hộp giữa cắt vào thân xe dù tâm đúng; hộp phải đủ to nhưng trượt khỏi thân xe | Phần xe đen bị xe xanh che nên phải xem thêm góc khác và cụm điểm LiDAR |
+| Ảnh Hội An | Pedestrian (người dắt xe) | Hai chân trên mặt đường, đứng bên cạnh xe, tay giữ tay lái, không ngồi yên | Thiếu tư thế rõ thì ghi "chờ kiểm thêm", xin góc nhìn ngang thấy chân và yên |
+| Lô A | Release | 3/60 = 5 %, đạt ngưỡng; quét đủ frame, không E5, không còn ca chờ | Ký giao lô |
+| Lô B | Rework | E5 xác minh: bỏ sót người ở 22 m (≤ 30 m) là lỗi nặng | Thêm hộp còn thiếu, ghi nhật ký frame, kiểm lại lô |
+| Lô C | Hold | Nghi có vật bỏ sót nhưng chưa đủ bằng chứng | Ghi frame và vị trí, tìm thêm góc camera hoặc cụm điểm để xác nhận rồi mới ký |
 
-Một điều tôi đổi hoặc vẫn còn phân vân sau khi tự đối chiếu:
+Một điều tôi đổi hoặc vẫn còn phân vân sau khi tự đối chiếu: ở Lô C, lúc đầu tôi chọn Rework vì nghĩ cứ nghi thiếu là phải sửa. Sau khi đối chiếu tôi đổi sang Hold, vì chưa xác minh được vật nên chưa thể ghi là lỗi E5. Khi gom nhật ký, tôi vẫn phân vân ranh giới giữa "nghi thiếu" và "thiếu đã xác minh" nếu vật nằm gần mốc 30 m.
