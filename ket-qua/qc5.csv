@@ -1,0 +1,61 @@
+qc_id,lat,frame,box_id,class,dist_m,dung_sai,ma_loi,muc,rule_id,ambiguous_pending,ghi_chu
+QC-01,L1,s01f27,1003,Car,6.76,±5%,,,,no,không cờ
+QC-02,L1,s01f27,1007,Car,48.18,±15%,,,,no,không cờ
+QC-03,L1,s01f27,1012,Car,16.56,±5%,,,,no,"cờ R_DAY đã xử lý ở cổng QC: chỉ R_DAY cờ (mặt đường p5 thấp hơn mặt đường thật ~0,1 m); R_GROUND_BAND đạt ≤ 0,3 m, giữ"
+QC-04,L1,s01f34,1019,Car,8.76,±5%,,,,no,không cờ
+QC-05,L1,s01f34,1022,Cyclist,17.87,±10%,,,,no,"cờ R_DAY đã xử lý ở cổng QC: chỉ R_DAY cờ (mặt đường p5 thấp hơn mặt đường thật ~0,1 m); R_GROUND_BAND đạt ≤ 0,3 m, giữ"
+QC-06,L1,s03f41,1032,Car,12.61,±5%,,,,no,không cờ
+QC-07,L1,s03f41,1034,Car,36.90,±15%,,,,no,không cờ
+QC-08,L1,s04f19,1037,Car,8.48,±5%,,,,no,không cờ
+QC-09,L1,s04f19,1046,Car,28.08,±5%,,,,no,không cờ
+QC-10,L1,s04f19,1053,Car,10.16,±5%,,,,no,"cờ R_DAY+R_GROUND_BAND đã xử lý ở cổng QC: view bên: nâng/hạ làm > 10 % điểm vật ra khỏi hộp hoặc lệch > 1 m (gờ, dốc, 10 m), giữ đáy theo cụm điểm"
+QC-11,L1,s05f07,1059,Car,14.91,±5%,,,,no,không cờ
+QC-12,L1,s05f07,1063,Car,26.60,±5%,,,,no,không cờ
+QC-13,L1,s05f07,1065,Car,11.55,±5%,,,,no,không cờ
+QC-14,L1,s05f07,1067,Car,36.32,±15%,,,,no,"cờ R_DAY đã xử lý ở cổng QC: chỉ R_DAY cờ (mặt đường p5 thấp hơn mặt đường thật ~0,1 m); R_GROUND_BAND đạt ≤ 0,3 m, giữ"
+QC-15,L1,s05f07,1075,Truck,15.58,±5%,,,,no,cờ R_HEADING đã xử lý ở cổng QC: đã đối chiếu camera: mặt xe thấy được khớp hướng hộp; cờ do cụm điểm chữ L / xe cùng hàng ngược chiều
+QC-16,L2,s01f02,2010,Car,28.90,±5%,,,,no,không cờ
+QC-17,L2,s01f02,2011,Car,44.94,±15%,,,,no,"cờ R_VEG đã xử lý ở cổng QC: đã mở camera/LiDAR: vật thật (78 điểm, 45 m, nóc xe sau bụi cây hoặc xe dưới tán cây), giữ hộp"
+QC-18,L2,s01f02,2013,Cyclist,38.29,±15%,,,,no,không cờ
+QC-19,L2,s02f55,2032,Car,12.48,±5%,,,,no,"cờ R_DAY đã xử lý ở cổng QC: chỉ R_DAY cờ (mặt đường p5 thấp hơn mặt đường thật ~0,1 m); R_GROUND_BAND đạt ≤ 0,3 m, giữ"
+QC-20,L2,s02f55,2038,Pedestrian,36.74,±15%,,,,no,không cờ
+QC-21,L2,s02f55,2041,Cyclist,24.08,±10%,,,,no,"cờ R_DAY+R_GROUND_BAND đã xử lý ở cổng QC: view bên: nâng/hạ làm > 10 % điểm vật ra khỏi hộp hoặc lệch > 1 m (gờ, dốc, 24 m), giữ đáy theo cụm điểm"
+QC-22,L2,s04f27,2044,Car,13.40,±5%,,,,no,không cờ
+QC-23,L2,s04f27,2052,Car,27.28,±5%,,,,no,không cờ
+QC-24,L2,s04f27,2057,Cyclist,13.12,±10%,,,,no,"cờ R_DAY đã xử lý ở cổng QC: chỉ R_DAY cờ (mặt đường p5 thấp hơn mặt đường thật ~0,1 m); R_GROUND_BAND đạt ≤ 0,3 m, giữ"
+QC-25,L2,s04f32,2059,Car,25.75,±5%,,,,no,không cờ
+QC-26,L2,s04f32,2063,Car,25.24,±5%,,,,no,không cờ
+QC-27,L2,s05f09,2067,Car,16.82,±5%,,,,no,không cờ
+QC-28,L2,s05f09,2068,Car,17.57,±5%,,,,no,không cờ
+QC-29,L2,s05f09,2079,Car,29.45,±5%,,,,no,không cờ
+QC-30,L2,s05f09,2084,Car,27.03,±5%,,,,no,không cờ
+QC-31,L3,s01f20,3007,Car,46.91,±15%,,,,no,không cờ
+QC-32,L3,s01f20,3013,Bus,17.60,±5%,,,,no,không cờ
+QC-33,L3,s01f52,3014,Car,9.26,±5%,,,,no,không cờ
+QC-34,L3,s01f52,3019,Car,21.82,±5%,,,,no,không cờ
+QC-35,L3,s01f52,3021,Car,6.66,±5%,,,,no,không cờ
+QC-36,L3,s01f52,3023,Car,21.50,±5%,,,,no,không cờ
+QC-37,L3,s01f52,3027,Car,28.83,±5%,,,,no,"cờ R_VEG đã xử lý ở cổng QC: đã mở camera/LiDAR: vật thật (28 điểm, 29 m, nóc xe sau bụi cây hoặc xe dưới tán cây), giữ hộp"
+QC-38,L3,s01f52,3028,Cyclist,48.77,±15%,,,,no,không cờ
+QC-39,L3,s02f12,3031,Car,10.15,±5%,,,,no,không cờ
+QC-40,L3,s02f12,3040,Car,17.94,±5%,,,,no,"cờ R_DAY đã xử lý ở cổng QC: chỉ R_DAY cờ (mặt đường p5 thấp hơn mặt đường thật ~0,1 m); R_GROUND_BAND đạt ≤ 0,3 m, giữ"
+QC-41,L3,s02f31,3048,Car,18.96,±5%,,,,no,không cờ
+QC-42,L3,s02f31,3075,Pedestrian,47.45,±15%,,,,no,không cờ
+QC-43,L3,s03f32,3057,Cyclist,26.41,±10%,,,,no,không cờ
+QC-44,L3,s04f36,3065,Car,46.86,±15%,,,,no,không cờ
+QC-45,L3,s04f36,3068,Car,33.13,±15%,,,,no,"cờ R_VEG đã xử lý ở cổng QC: đã mở camera/LiDAR: vật thật (58 điểm, 33 m, nóc xe sau bụi cây hoặc xe dưới tán cây), giữ hộp"
+QC-46,L4,s02f07,4002,Car,27.65,±5%,,,,no,không cờ
+QC-47,L4,s02f07,4012,Car,41.88,±15%,,,,no,không cờ
+QC-48,L4,s02f07,4013,Car,37.61,±15%,,,,no,"cờ R_VEG đã xử lý ở cổng QC: đã mở camera/LiDAR: vật thật (58 điểm, 38 m, nóc xe sau bụi cây hoặc xe dưới tán cây), giữ hộp"
+QC-49,L4,s03f54,4031,Cyclist,12.80,±10%,,,,no,"cờ R_DAY đã xử lý ở cổng QC: chỉ R_DAY cờ (mặt đường p5 thấp hơn mặt đường thật ~0,1 m); R_GROUND_BAND đạt ≤ 0,3 m, giữ"
+QC-50,L4,s03f56,4036,Car,6.70,±5%,,,,no,không cờ
+QC-51,L4,s03f56,4040,Cyclist,12.73,±10%,,,,no,"cờ R_DAY đã xử lý ở cổng QC: chỉ R_DAY cờ (mặt đường p5 thấp hơn mặt đường thật ~0,1 m); R_GROUND_BAND đạt ≤ 0,3 m, giữ"
+QC-52,L4,s04f52,4046,Car,32.95,±15%,,,,no,không cờ
+QC-53,L4,s05f05,4052,Car,18.69,±5%,,,,no,không cờ
+QC-54,L4,s05f05,4054,Car,10.91,±5%,,,,no,không cờ
+QC-55,L4,s05f05,4056,Car,25.13,±5%,,,,no,không cờ
+QC-56,L4,s05f05,4060,Car,14.84,±5%,,,,no,"cờ R_DAY đã xử lý ở cổng QC: chỉ R_DAY cờ (mặt đường p5 thấp hơn mặt đường thật ~0,1 m); R_GROUND_BAND đạt ≤ 0,3 m, giữ"
+QC-57,L4,s05f05,4066,Car,35.73,±15%,,,,no,không cờ
+QC-58,L4,s05f05,4067,Car,49.55,±15%,,,,no,không cờ
+QC-59,L4,s05f05,4068,Cyclist,30.91,±15%,,,,no,"cờ R_DAY đã xử lý ở cổng QC: chỉ R_DAY cờ (mặt đường p5 thấp hơn mặt đường thật ~0,1 m); R_GROUND_BAND đạt ≤ 0,3 m, giữ"
+QC-60,L4,s05f05,4071,Cyclist,22.65,±10%,,,,no,"cờ R_DAY đã xử lý ở cổng QC: chỉ R_DAY cờ (mặt đường p5 thấp hơn mặt đường thật ~0,1 m); R_GROUND_BAND đạt ≤ 0,3 m, giữ"

@@ -1,0 +1,9 @@
+lat,frame,finding_id,trang_thai,class,dist_m,ma_loi,muc,rule_id,bang_chung,nguoi_kiem,nguoi_phan_xu,ghi_chu
+L1,s03f30,F-L1-s03f30-0,da_quet_khong_E5,,,,,,"5 hộp lô ≤50 m; 5 ứng viên PointPillars đạt ngưỡng, cả 5 đã trùng hộp lô hoặc hộp ma đã xác minh",TD,TB,frame thưa nhất phần (5 hộp ≤50 m); không phát hiện E5
+L1,s04f19,F-L1-s04f19-0,da_quet_khong_E5,,,,,,"21 hộp lô ≤50 m; 21 ứng viên PointPillars đạt ngưỡng, cả 21 đã trùng hộp lô hoặc hộp ma đã xác minh",TD,TB,frame khó (nhiều hộp nhất phần) (21 hộp ≤50 m); không phát hiện E5
+L2,s04f32,F-L2-s04f32-0,da_quet_khong_E5,,,,,,"9 hộp lô ≤50 m; 9 ứng viên PointPillars đạt ngưỡng, cả 9 đã trùng hộp lô hoặc hộp ma đã xác minh",TD,TB,frame thưa nhất phần (9 hộp ≤50 m); không phát hiện E5
+L2,s05f09,F-L2-s05f09-0,da_quet_khong_E5,,,,,,"21 hộp lô ≤50 m; 21 ứng viên PointPillars đạt ngưỡng, cả 21 đã trùng hộp lô hoặc hộp ma đã xác minh",TD,TB,frame khó (nhiều hộp nhất phần) (21 hộp ≤50 m); không phát hiện E5
+L3,s03f32,F-L3-s03f32-0,da_quet_khong_E5,,,,,,"5 hộp lô ≤50 m; 7 ứng viên PointPillars đạt ngưỡng, cả 7 đã trùng hộp lô hoặc hộp ma đã xác minh",TD,TB,frame thưa nhất phần (5 hộp ≤50 m); không phát hiện E5
+L3,s01f52,F-L3-s01f52-0,da_quet_khong_E5,,,,,,"15 hộp lô ≤50 m; 16 ứng viên PointPillars đạt ngưỡng, cả 16 đã trùng hộp lô hoặc hộp ma đã xác minh",TD,TB,frame khó (nhiều hộp nhất phần) (15 hộp ≤50 m); không phát hiện E5
+L4,s03f56,F-L4-s03f56-0,da_quet_khong_E5,,,,,,"9 hộp lô ≤50 m; 10 ứng viên PointPillars đạt ngưỡng, cả 10 đã trùng hộp lô hoặc hộp ma đã xác minh",TD,TB,frame thưa nhất phần (9 hộp ≤50 m); không phát hiện E5
+L4,s05f05,F-L4-s05f05-0,da_quet_khong_E5,,,,,,"19 hộp lô ≤50 m; 21 ứng viên PointPillars đạt ngưỡng, cả 21 đã trùng hộp lô hoặc hộp ma đã xác minh",TD,TB,frame khó (nhiều hộp nhất phần) (19 hộp ≤50 m); không phát hiện E5
