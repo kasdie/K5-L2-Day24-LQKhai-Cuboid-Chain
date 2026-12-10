@@ -24,16 +24,15 @@
 - **Một việc sẽ làm khác:** Dù cổng QC với `R_EXTENT` v1 (`5%` và `≥ 0,2 m` trong `30 m`, `15%` ngoài `30 m`) đã chặn được E3 ngay ở lượt tác giả, ở lượt tác giả và K1 vẫn cần rà chủ động cờ `R_OCCL` (`3/6` khớp vòng 2) và đối chiếu camera cho hộp bị che khuất nặng (`R-LQK-01`), vì lỗi duy nhất còn lại của `L4` ở vòng 2 là `1/1` lỗi E8 (`s05f05 #4065`, bị che `96%` góc nhìn, `25` điểm).
 
 ## 5. Phiếu tự kiểm bài ảnh
-*Lưu ý: mỗi người tự điền sau khi làm `docs/lab/nhap-mon-day-24.html`.*
 
 | Ca | Kết luận của tôi | Dấu hiệu tôi nhìn thấy | Việc cần kiểm thêm hoặc hành động kế tiếp |
 | --- | --- | --- | --- |
-| Ảnh bãi xe · Hướng đầu | | | |
-| Sơ đồ · Đáy hộp | | | |
-| Sơ đồ · Kích thước và tâm | | | |
-| Ảnh Hội An | | | |
-| Lô A | | | |
-| Lô B | | | |
-| Lô C | | | |
+| Ảnh bãi xe · Hướng đầu | E1 ngược đầu | Mũi tên hướng chỉ vào cụm đèn đỏ, tức là phía đuôi xe | Xoay hộp 180° ở view Top, giữ nguyên tâm và kích thước, đối chiếu lại camera |
+| Sơ đồ · Đáy hộp | E2 hộp lơ lửng | Thấy khe hở giữa đáy hộp và mặt đường dưới bánh xe | Hạ cả hộp ở view Side chứ không kéo cạnh đáy, vì kéo cạnh làm hộp cao thêm |
+| Sơ đồ · Kích thước và tâm | Hộp giữa: E3, nới cạnh. Hộp phải: E7, dời cả hộp | Hộp giữa có mép cắt thân xe; hộp phải đúng cỡ nhưng lệch khỏi thân xe | Xe đen bị xe xanh che một phần, cần thêm góc nhìn và cụm điểm LiDAR |
+| Ảnh Hội An | Pedestrian | Người đứng cạnh xe đạp, chân chạm đất, tay giữ tay lái, không ngồi trên yên | Nếu chân hoặc tư thế bị che thì ghi "chờ kiểm thêm" và tìm góc nhìn ngang |
+| Lô A | Release | 3/60 = 5 %, đạt ngưỡng; quét đủ frame, không có E5, không còn ca chờ | Ký giao lô |
+| Lô B | Rework | Có E5 đã xác minh: người ở 22 m, trong 30 m nên là lỗi nặng | Thêm hộp, ghi vào nhật ký frame, kiểm lại lô |
+| Lô C | Hold | Có vật nghi bỏ sót nhưng chưa đủ bằng chứng | Ghi frame và vị trí nghi thiếu, tìm thêm camera hoặc cụm điểm rồi mới ký |
 
-Một điều tôi đổi hoặc vẫn còn phân vân sau khi tự đối chiếu:
+Một điều tôi đổi hoặc vẫn còn phân vân sau khi tự đối chiếu: ở Lô A, tôi từng định chọn Hold vì 3/60 vừa chạm đúng 5 %. Sau khi đối chiếu tôi hiểu ngưỡng là ≤ 5 % nên vẫn Release được, khi đã quét đủ frame và không còn E5. Tôi còn phân vân với mẫu nhỏ: 0/60 hay 3/60 vẫn có khoảng tin cậy rộng, nên khi làm QA lead tôi muốn ghi rõ giới hạn này trong quyết định lô.
