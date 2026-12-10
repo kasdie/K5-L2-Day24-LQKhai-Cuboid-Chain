@@ -1,0 +1,744 @@
+{
+ "round1": {
+  "audit_rows": 66,
+  "by_code": {
+   "E3": 9,
+   "E2": 8,
+   "E8": 8,
+   "E7": 20,
+   "E5": 7,
+   "E1": 2,
+   "E6": 10,
+   "E4": 2
+  },
+  "by_source": {
+   "PL": 52,
+   "T": 10,
+   "K1": 4
+  },
+  "by_muc": {
+   "chinh": 54,
+   "nhe": 8,
+   "nang": 4
+  },
+  "parts": {
+   "L1": {
+    "T": "TA",
+    "K1": "TB",
+    "K2": "TC",
+    "boxes_T": 76,
+    "errors_found": 12,
+    "per10": 1.58,
+    "by_code": {
+     "E3": 1,
+     "E2": 1,
+     "E8": 4,
+     "E7": 2,
+     "E5": 1,
+     "E1": 1,
+     "E6": 1,
+     "E4": 1
+    },
+    "found_by_K1": 2,
+    "found_by_K2": 10,
+    "K1_missed": 10,
+    "K1_caused": 0,
+    "script_flagged_found": 0
+   },
+   "L2": {
+    "T": "TB",
+    "K1": "TC",
+    "K2": "TD",
+    "boxes_T": 87,
+    "errors_found": 12,
+    "per10": 1.38,
+    "by_code": {
+     "E3": 2,
+     "E2": 1,
+     "E5": 1,
+     "E6": 2,
+     "E7": 5,
+     "E4": 1
+    },
+    "found_by_K1": 4,
+    "found_by_K2": 8,
+    "K1_missed": 8,
+    "K1_caused": 0,
+    "script_flagged_found": 0
+   },
+   "L3": {
+    "T": "TC",
+    "K1": "TD",
+    "K2": "TA",
+    "boxes_T": 71,
+    "errors_found": 17,
+    "per10": 2.39,
+    "by_code": {
+     "E5": 4,
+     "E2": 2,
+     "E3": 2,
+     "E7": 7,
+     "E8": 2
+    },
+    "found_by_K1": 4,
+    "found_by_K2": 13,
+    "K1_missed": 11,
+    "K1_caused": 2,
+    "script_flagged_found": 0
+   },
+   "L4": {
+    "T": "TD",
+    "K1": "TA",
+    "K2": "TB",
+    "boxes_T": 85,
+    "errors_found": 25,
+    "per10": 2.94,
+    "by_code": {
+     "E3": 4,
+     "E2": 4,
+     "E6": 7,
+     "E7": 6,
+     "E8": 2,
+     "E1": 1,
+     "E5": 1
+    },
+    "found_by_K1": 8,
+    "found_by_K2": 17,
+    "K1_missed": 15,
+    "K1_caused": 2,
+    "script_flagged_found": 0
+   }
+  },
+  "script_eval": {
+   "audit_so_duoc": 59,
+   "audit_ngoai_mau": {
+    "E5": 7
+   },
+   "co": 323,
+   "khop": 48,
+   "recall": 0.814,
+   "precision_toi_thieu": 0.149,
+   "theo_ma_loi": {
+    "E1": {
+     "audit": 2,
+     "co": 24,
+     "khop": 0,
+     "recall": 0.0,
+     "precision_toi_thieu": 0.0
+    },
+    "E2": {
+     "audit": 8,
+     "co": 105,
+     "khop": 8,
+     "recall": 1.0,
+     "precision_toi_thieu": 0.076
+    },
+    "E3": {
+     "audit": 9,
+     "co": 40,
+     "khop": 8,
+     "recall": 0.889,
+     "precision_toi_thieu": 0.2
+    },
+    "E4": {
+     "audit": 2,
+     "co": 0,
+     "khop": 0,
+     "recall": 0.0,
+     "precision_toi_thieu": null
+    },
+    "E6": {
+     "audit": 10,
+     "co": 86,
+     "khop": 4,
+     "recall": 0.4,
+     "precision_toi_thieu": 0.047
+    },
+    "E7": {
+     "audit": 20,
+     "co": 52,
+     "khop": 20,
+     "recall": 1.0,
+     "precision_toi_thieu": 0.385
+    },
+    "E8": {
+     "audit": 8,
+     "co": 16,
+     "khop": 8,
+     "recall": 1.0,
+     "precision_toi_thieu": 0.5
+    }
+   },
+   "theo_luat": {
+    "R_CENTER": {
+     "co": 52,
+     "khop": 20,
+     "precision_toi_thieu": 0.385
+    },
+    "R_DAY": {
+     "co": 97,
+     "khop": 4,
+     "precision_toi_thieu": 0.041
+    },
+    "R_EXTENT": {
+     "co": 37,
+     "khop": 7,
+     "precision_toi_thieu": 0.189
+    },
+    "R_GROUND_BAND": {
+     "co": 42,
+     "khop": 8,
+     "precision_toi_thieu": 0.19
+    },
+    "R_HEADING": {
+     "co": 16,
+     "khop": 0,
+     "precision_toi_thieu": 0.0
+    },
+    "R_HEADING_ROW": {
+     "co": 8,
+     "khop": 0,
+     "precision_toi_thieu": 0.0
+    },
+    "R_OCCL": {
+     "co": 16,
+     "khop": 8,
+     "precision_toi_thieu": 0.5
+    },
+    "R_SIZE": {
+     "co": 3,
+     "khop": 1,
+     "precision_toi_thieu": 0.333
+    },
+    "R_VEG": {
+     "co": 86,
+     "khop": 4,
+     "precision_toi_thieu": 0.047
+    }
+   }
+  },
+  "audit_report": {
+   "loi_tac_gia": [
+    {
+     "tac_gia": "TA",
+     "ma_loi": "E5",
+     "so_loi": 1
+    },
+    {
+     "tac_gia": "TA",
+     "ma_loi": "E7",
+     "so_loi": 1
+    },
+    {
+     "tac_gia": "TB",
+     "ma_loi": "E5",
+     "so_loi": 1
+    },
+    {
+     "tac_gia": "TB",
+     "ma_loi": "E7",
+     "so_loi": 1
+    },
+    {
+     "tac_gia": "TC",
+     "ma_loi": "E5",
+     "so_loi": 4
+    },
+    {
+     "tac_gia": "TD",
+     "ma_loi": "E3",
+     "so_loi": 1
+    },
+    {
+     "tac_gia": "TD",
+     "ma_loi": "E5",
+     "so_loi": 1
+    }
+   ],
+   "loi_con_ton_sau_k1": [
+    {
+     "k1": "TA",
+     "ma_loi": "E1",
+     "so_loi": 1
+    },
+    {
+     "k1": "TA",
+     "ma_loi": "E5",
+     "so_loi": 1
+    },
+    {
+     "k1": "TA",
+     "ma_loi": "E6",
+     "so_loi": 7
+    },
+    {
+     "k1": "TA",
+     "ma_loi": "E7",
+     "so_loi": 4
+    },
+    {
+     "k1": "TA",
+     "ma_loi": "E8",
+     "so_loi": 2
+    },
+    {
+     "k1": "TB",
+     "ma_loi": "E1",
+     "so_loi": 1
+    },
+    {
+     "k1": "TB",
+     "ma_loi": "E4",
+     "so_loi": 1
+    },
+    {
+     "k1": "TB",
+     "ma_loi": "E5",
+     "so_loi": 1
+    },
+    {
+     "k1": "TB",
+     "ma_loi": "E6",
+     "so_loi": 1
+    },
+    {
+     "k1": "TB",
+     "ma_loi": "E7",
+     "so_loi": 2
+    },
+    {
+     "k1": "TB",
+     "ma_loi": "E8",
+     "so_loi": 4
+    },
+    {
+     "k1": "TC",
+     "ma_loi": "E4",
+     "so_loi": 1
+    },
+    {
+     "k1": "TC",
+     "ma_loi": "E6",
+     "so_loi": 2
+    },
+    {
+     "k1": "TC",
+     "ma_loi": "E7",
+     "so_loi": 5
+    },
+    {
+     "k1": "TD",
+     "ma_loi": "E5",
+     "so_loi": 3
+    },
+    {
+     "k1": "TD",
+     "ma_loi": "E7",
+     "so_loi": 6
+    },
+    {
+     "k1": "TD",
+     "ma_loi": "E8",
+     "so_loi": 2
+    }
+   ]
+  }
+ },
+ "round2": {
+  "audit_rows": 12,
+  "by_code": {
+   "E6": 3,
+   "E7": 2,
+   "E1": 3,
+   "E4": 1,
+   "E8": 3
+  },
+  "by_source": {
+   "PL": 8,
+   "T": 4
+  },
+  "by_muc": {
+   "chinh": 6,
+   "nang": 3,
+   "nhe": 3
+  },
+  "parts": {
+   "L1": {
+    "T": "TA",
+    "K1": "TC",
+    "K2": "TB",
+    "boxes_T": 75,
+    "errors_found": 3,
+    "per10": 0.4,
+    "by_code": {
+     "E6": 1,
+     "E7": 1,
+     "E1": 1
+    },
+    "found_by_K1": 3,
+    "found_by_K2": 0,
+    "K1_missed": 0,
+    "K1_caused": 0,
+    "script_flagged_found": 1
+   },
+   "L2": {
+    "T": "TB",
+    "K1": "TD",
+    "K2": "TC",
+    "boxes_T": 85,
+    "errors_found": 0,
+    "per10": 0.0,
+    "by_code": {},
+    "found_by_K1": 0,
+    "found_by_K2": 0,
+    "K1_missed": 0,
+    "K1_caused": 0,
+    "script_flagged_found": 0
+   },
+   "L3": {
+    "T": "TC",
+    "K1": "TA",
+    "K2": "TD",
+    "boxes_T": 74,
+    "errors_found": 8,
+    "per10": 1.08,
+    "by_code": {
+     "E4": 1,
+     "E7": 1,
+     "E6": 2,
+     "E1": 2,
+     "E8": 2
+    },
+    "found_by_K1": 6,
+    "found_by_K2": 2,
+    "K1_missed": 2,
+    "K1_caused": 0,
+    "script_flagged_found": 3
+   },
+   "L4": {
+    "T": "TD",
+    "K1": "TB",
+    "K2": "TA",
+    "boxes_T": 78,
+    "errors_found": 1,
+    "per10": 0.13,
+    "by_code": {
+     "E8": 1
+    },
+    "found_by_K1": 0,
+    "found_by_K2": 1,
+    "K1_missed": 1,
+    "K1_caused": 0,
+    "script_flagged_found": 1
+   }
+  },
+  "script_eval": {
+   "audit_so_duoc": 12,
+   "audit_ngoai_mau": {},
+   "co": 200,
+   "khop": 5,
+   "recall": 0.417,
+   "precision_toi_thieu": 0.025,
+   "theo_ma_loi": {
+    "E1": {
+     "audit": 3,
+     "co": 19,
+     "khop": 0,
+     "recall": 0.0,
+     "precision_toi_thieu": 0.0
+    },
+    "E2": {
+     "audit": 0,
+     "co": 89,
+     "khop": 0,
+     "recall": null,
+     "precision_toi_thieu": 0.0
+    },
+    "E3": {
+     "audit": 0,
+     "co": 2,
+     "khop": 0,
+     "recall": null,
+     "precision_toi_thieu": 0.0
+    },
+    "E4": {
+     "audit": 1,
+     "co": 0,
+     "khop": 0,
+     "recall": 0.0,
+     "precision_toi_thieu": null
+    },
+    "E6": {
+     "audit": 3,
+     "co": 72,
+     "khop": 0,
+     "recall": 0.0,
+     "precision_toi_thieu": 0.0
+    },
+    "E7": {
+     "audit": 2,
+     "co": 12,
+     "khop": 2,
+     "recall": 1.0,
+     "precision_toi_thieu": 0.167
+    },
+    "E8": {
+     "audit": 3,
+     "co": 6,
+     "khop": 3,
+     "recall": 1.0,
+     "precision_toi_thieu": 0.5
+    }
+   },
+   "theo_luat": {
+    "R_CENTER": {
+     "co": 12,
+     "khop": 2,
+     "precision_toi_thieu": 0.167
+    },
+    "R_DAY": {
+     "co": 85,
+     "khop": 0,
+     "precision_toi_thieu": 0.0
+    },
+    "R_GROUND_BAND": {
+     "co": 33,
+     "khop": 0,
+     "precision_toi_thieu": 0.0
+    },
+    "R_HEADING": {
+     "co": 15,
+     "khop": 0,
+     "precision_toi_thieu": 0.0
+    },
+    "R_HEADING_ROW": {
+     "co": 4,
+     "khop": 0,
+     "precision_toi_thieu": 0.0
+    },
+    "R_OCCL": {
+     "co": 6,
+     "khop": 3,
+     "precision_toi_thieu": 0.5
+    },
+    "R_SIZE": {
+     "co": 2,
+     "khop": 0,
+     "precision_toi_thieu": 0.0
+    },
+    "R_VEG": {
+     "co": 72,
+     "khop": 0,
+     "precision_toi_thieu": 0.0
+    }
+   }
+  },
+  "audit_report": {
+   "loi_tac_gia": [
+    {
+     "tac_gia": "TA",
+     "ma_loi": "E7",
+     "so_loi": 1
+    },
+    {
+     "tac_gia": "TC",
+     "ma_loi": "E7",
+     "so_loi": 1
+    },
+    {
+     "tac_gia": "TC",
+     "ma_loi": "E8",
+     "so_loi": 2
+    }
+   ],
+   "loi_con_ton_sau_k1": [
+    {
+     "k1": "TA",
+     "ma_loi": "E8",
+     "so_loi": 2
+    },
+    {
+     "k1": "TB",
+     "ma_loi": "E8",
+     "so_loi": 1
+    }
+   ]
+  }
+ },
+ "members": {
+  "TA": {
+   "part": "L1",
+   "metric": "lỗi người kiểm tìm thấy trong bản tác giả bàn giao / 10 hộp",
+   "r1": 1.58,
+   "target": 1.0,
+   "r2": 0.4,
+   "achievement": 1
+  },
+  "TB": {
+   "part": "L2",
+   "metric": "lỗi người kiểm tìm thấy trong bản tác giả bàn giao / 10 hộp",
+   "r1": 1.38,
+   "target": 0.8,
+   "r2": 0.0,
+   "achievement": 1
+  },
+  "TC": {
+   "part": "L3",
+   "metric": "lỗi người kiểm tìm thấy trong bản tác giả bàn giao / 10 hộp",
+   "r1": 2.39,
+   "target": 1.2,
+   "r2": 1.08,
+   "achievement": 1
+  },
+  "TD": {
+   "part": "L4",
+   "metric": "lỗi người kiểm tìm thấy trong bản tác giả bàn giao / 10 hộp",
+   "r1": 2.94,
+   "target": 1.5,
+   "r2": 0.13,
+   "achievement": 1
+  }
+ },
+ "improvement_points": 7.0,
+ "prelabel_cost": {
+  "L1": {
+   "v0": {
+    "frames": 6,
+    "prelabel": 76,
+    "final": 76,
+    "kept": 66,
+    "edited": 8,
+    "deleted": 2,
+    "added": 2,
+    "chi_phi_sua": 6.6,
+    "chi_phi_ve_tu_dau": 76,
+    "tiet_kiem": 0.913
+   },
+   "v1": {
+    "frames": 6,
+    "prelabel": 76,
+    "final": 74,
+    "kept": 56,
+    "edited": 16,
+    "deleted": 4,
+    "added": 2,
+    "chi_phi_sua": 11.2,
+    "chi_phi_ve_tu_dau": 74,
+    "tiet_kiem": 0.849
+   }
+  },
+  "L2": {
+   "v0": {
+    "frames": 6,
+    "prelabel": 87,
+    "final": 86,
+    "kept": 78,
+    "edited": 5,
+    "deleted": 4,
+    "added": 3,
+    "chi_phi_sua": 6.7,
+    "chi_phi_ve_tu_dau": 86,
+    "tiet_kiem": 0.922
+   },
+   "v1": {
+    "frames": 6,
+    "prelabel": 87,
+    "final": 85,
+    "kept": 75,
+    "edited": 7,
+    "deleted": 5,
+    "added": 3,
+    "chi_phi_sua": 8.0,
+    "chi_phi_ve_tu_dau": 85,
+    "tiet_kiem": 0.906
+   }
+  },
+  "L3": {
+   "v0": {
+    "frames": 6,
+    "prelabel": 71,
+    "final": 75,
+    "kept": 65,
+    "edited": 6,
+    "deleted": 0,
+    "added": 4,
+    "chi_phi_sua": 7.0,
+    "chi_phi_ve_tu_dau": 75,
+    "tiet_kiem": 0.907
+   },
+   "v1": {
+    "frames": 6,
+    "prelabel": 71,
+    "final": 72,
+    "kept": 56,
+    "edited": 11,
+    "deleted": 4,
+    "added": 5,
+    "chi_phi_sua": 11.7,
+    "chi_phi_ve_tu_dau": 72,
+    "tiet_kiem": 0.838
+   }
+  },
+  "L4": {
+   "v0": {
+    "frames": 6,
+    "prelabel": 85,
+    "final": 79,
+    "kept": 70,
+    "edited": 8,
+    "deleted": 7,
+    "added": 1,
+    "chi_phi_sua": 7.1,
+    "chi_phi_ve_tu_dau": 79,
+    "tiet_kiem": 0.91
+   },
+   "v1": {
+    "frames": 6,
+    "prelabel": 85,
+    "final": 78,
+    "kept": 68,
+    "edited": 9,
+    "deleted": 8,
+    "added": 1,
+    "chi_phi_sua": 7.9,
+    "chi_phi_ve_tu_dau": 78,
+    "tiet_kiem": 0.899
+   }
+  }
+ },
+ "qc_gate_r2": {
+  "rows": 318,
+  "by": {
+   "luot1:E2:giu_lai": 45,
+   "luot1:E7:giu_lai": 8,
+   "luot1:E6:giu_lai": 36,
+   "luot1:E3:da_sua": 15,
+   "luot1:E6:da_sua": 4,
+   "luot1:E1:giu_lai": 9,
+   "luot2:E2:giu_lai": 44,
+   "luot2:E7:giu_lai": 5,
+   "luot2:E6:giu_lai": 36,
+   "luot2:E1:giu_lai": 10,
+   "luot3:E2:giu_lai": 44,
+   "luot3:E7:giu_lai": 5,
+   "luot3:E6:giu_lai": 36,
+   "luot3:E1:giu_lai": 10,
+   "luot1:E1:da_sua": 2,
+   "luot1:E3:giu_lai": 1,
+   "luot1:E8:giu_lai": 2,
+   "luot2:E3:giu_lai": 1,
+   "luot2:E8:giu_lai": 3,
+   "luot3:E3:giu_lai": 1,
+   "luot1:E7:da_sua": 1
+  }
+ },
+ "v1_boxes": 309,
+ "camera_review": {
+  "cars_reviewed": 221,
+  "reversed": 7,
+  "ghosts": 17,
+  "class_fixed": 3,
+  "note": "7 ngược đầu, 17 hộp ma, 3 sai lớp (Truck, Bus, Cyclist)"
+ },
+ "efficiency_note": "không đo phút thực tế của người; dây chuyền chạy bằng công cụ"
+}

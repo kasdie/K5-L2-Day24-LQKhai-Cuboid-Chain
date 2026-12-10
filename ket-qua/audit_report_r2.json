@@ -1,0 +1,31 @@
+{
+  "loi_tac_gia": [
+    {
+      "tac_gia": "TA",
+      "ma_loi": "E7",
+      "so_loi": 1
+    },
+    {
+      "tac_gia": "TC",
+      "ma_loi": "E7",
+      "so_loi": 1
+    },
+    {
+      "tac_gia": "TC",
+      "ma_loi": "E8",
+      "so_loi": 2
+    }
+  ],
+  "loi_con_ton_sau_k1": [
+    {
+      "k1": "TA",
+      "ma_loi": "E8",
+      "so_loi": 2
+    },
+    {
+      "k1": "TB",
+      "ma_loi": "E8",
+      "so_loi": 1
+    }
+  ]
+}

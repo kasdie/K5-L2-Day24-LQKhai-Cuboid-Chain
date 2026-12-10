@@ -1,0 +1,13 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu,co_bi_script_co
+2,L1,s01f34,1026,Car,TA,TC,2,E6,chinh,co,PL,"[R-LQK-02] hộp ma: camera thấy barie cổng gác, LiDAR đỉnh 1,54 m, 91% điểm dưới 1 m",khong
+2,L1,s01f27,1014,Car,TA,TC,2,E7,chinh,co,T,[R-LQK-07] tâm lệch 0.37 m so với cụm điểm (view trên),co
+2,L1,s04f19,1050,Car,TA,TC,2,E1,nang,co,PL,"[R-LQK-03] ngược đầu: dòng xe cùng làn đều thấy đuôi, hộp chỉ về phía camera",khong
+2,L3,s01f20,3013,Car,TC,TA,2,E4,chinh,co,PL,"[R-LQK-05] Car→Bus: hộp Car nằm trên thân xe buýt; cụm điểm dài ~12 m, cao 3,2 m → Bus",khong
+2,L3,s01f20,3013,Bus,TC,TA,2,E7,chinh,co,T,[R-LQK-07] tâm lệch 0.56 m so với cụm điểm (view trên),co
+2,L3,s01f52,3024,Car,TC,TA,2,E6,chinh,co,PL,"[R-LQK-02] hộp ma: gốc cây và xe đạp công cộng, không có ô tô",khong
+2,L3,s01f52,3025,Car,TC,TA,2,E1,nang,co,PL,"[R-LQK-03] ngược đầu: camera thấy đèn phanh và kính hậu xe van, hộp chỉ về phía camera",khong
+2,L3,s03f32,3059,Car,TC,TA,2,E6,chinh,co,PL,"[R-LQK-02] hộp ma: thảm cỏ và cây, không thấy xe",khong
+2,L3,s04f36,3070,Car,TC,TA,2,E1,nang,co,PL,"[R-LQK-03] ngược đầu: camera thấy đuôi xe (đèn hậu), hộp chỉ về phía camera",khong
+2,L3,s02f31,3074,Pedestrian,TC,TD,3,E8,nhe,co,T,"[R-LQK-01] bị che 100% góc nhìn, chỉ 22 điểm; occluded 0→1",co
+2,L3,s02f31,3075,Pedestrian,TC,TD,3,E8,nhe,co,T,"[R-LQK-01] bị che 100% góc nhìn, chỉ 14 điểm; occluded 0→1",co
+2,L4,s05f05,4065,Car,TD,TA,3,E8,nhe,co,PL,"[R-LQK-01] bị che 96% góc nhìn, chỉ 25 điểm; occluded 0→1",co
