@@ -1,0 +1,67 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
+1,L1,s03f41,1034,Car,TA,TB,2,E3,chinh,co,PL,[R-LQK-06] kích thước: l điểm 4.28>3.54
+1,L1,s01f27,1018,Cyclist,TA,TB,2,E2,chinh,co,PL,[R-LQK-04] đáy chìm 0.35 m so với mặt đường (view bên)
+1,L1,s03f41,1036,Car,TA,TC,3,E8,nhe,co,PL,"[R-LQK-01] bị che 100% góc nhìn, chỉ 9 điểm; occluded 0→1"
+1,L1,s01f34,1024,Pedestrian,TA,TC,3,E8,nhe,co,PL,"[R-LQK-01] bị che 100% góc nhìn, chỉ 13 điểm; occluded 0→1"
+1,L1,s03f30,1029,Cyclist,TA,TC,3,E7,chinh,co,T,[R-LQK-07] tâm lệch 0.37 m so với cụm điểm (view trên)
+1,L1,s03f30,1077,Pedestrian,TA,TC,3,E5,chinh,co,T,[R-LQK-02] Pedestrian 18 điểm ở 37.8 m chưa có hộp (score PP 0.47)
+1,L1,s01f27,1017,Car,TA,TC,3,E7,chinh,co,PL,[R-LQK-07] tâm lệch 0.39 m so với cụm điểm (view trên)
+1,L1,s04f19,1038,Car,TA,TC,3,E1,nang,co,PL,"[R-LQK-03] ngược đầu: camera thấy đèn hậu (xe chạy cùng chiều), hộp chỉ về phía camera"
+1,L1,s04f19,1056,Car,TA,TC,3,E8,nhe,co,PL,"[R-LQK-01] bị che 100% góc nhìn, chỉ 21 điểm; occluded 0→1"
+1,L1,s05f07,1061,Car,TA,TC,3,E6,chinh,co,PL,"[R-LQK-02] hộp ma: camera chỉ thấy bụi cây, LiDAR mặt phẳng đỉnh bụi 1,3 m"
+1,L1,s05f07,1075,Car,TA,TC,3,E4,chinh,co,PL,"[R-LQK-05] Car→Truck: xe tải (cabin xanh, cao 3,0 m) bị gán Car và ngược đầu; đổi Truck, l=7,5 m giữ mặt cabin theo LiDAR"
+1,L1,s05f07,1073,Car,TA,TC,3,E8,nhe,co,PL,"[R-LQK-01] bị che 98% góc nhìn, chỉ 15 điểm; occluded 0→1"
+1,L2,s02f55,2040,Car,TB,TC,2,E3,chinh,co,PL,[R-LQK-06] kích thước: l điểm 4.87>4.10
+1,L2,s02f55,2038,Pedestrian,TB,TC,2,E2,chinh,co,PL,[R-LQK-04] đáy lơ lửng 0.46 m so với mặt đường (view bên)
+1,L2,s02f55,2088,Pedestrian,TB,TC,2,E5,nang,co,T,[R-LQK-02] Pedestrian 90 điểm ở 14.9 m chưa có hộp (score PP 0.47)
+1,L2,s05f09,2085,Car,TB,TC,2,E3,chinh,co,PL,[R-LQK-06] kích thước: l=2.86<3.8
+1,L2,s02f55,2040,Car,TB,TD,3,E6,chinh,co,PL,"[R-LQK-02] hộp ma: khối đá cảnh và bồn hoa, không có xe"
+1,L2,s02f55,2039,Cyclist,TB,TD,3,E7,chinh,co,T,[R-LQK-07] tâm lệch 0.53 m so với cụm điểm (view trên)
+1,L2,s01f02,2016,Car,TB,TD,3,E4,chinh,co,PL,"[R-LQK-05] Car→Cyclist: camera thấy người đi xe máy (nhìn từ sau), cụm điểm rộng 0,8 m → Cyclist, hướng chạy ra xa"
+1,L2,s01f02,2015,Car,TB,TD,3,E7,chinh,co,PL,[R-LQK-07] tâm lệch 0.66 m so với cụm điểm (view trên)
+1,L2,s04f27,2051,Car,TB,TD,3,E7,chinh,co,PL,[R-LQK-07] tâm lệch 0.31 m so với cụm điểm (view trên)
+1,L2,s04f32,2062,Car,TB,TD,3,E7,chinh,co,PL,[R-LQK-07] tâm lệch 0.42 m so với cụm điểm (view trên)
+1,L2,s04f32,2066,Car,TB,TD,3,E7,chinh,co,PL,[R-LQK-07] tâm lệch 0.41 m so với cụm điểm (view trên)
+1,L2,s02f03,2031,Car,TB,TD,3,E6,chinh,co,PL,"[R-LQK-02] hộp ma: bụi cây và cây, không thấy xe trên camera"
+1,L3,s02f12,3072,Pedestrian,TC,TD,2,E5,nang,co,T,[R-LQK-02] Pedestrian 119 điểm ở 9.0 m chưa có hộp (score PP 0.41)
+1,L3,s01f52,3028,Cyclist,TC,TD,2,E2,chinh,co,PL,[R-LQK-04] đáy chìm 0.38 m so với mặt đường (view bên)
+1,L3,s02f31,3050,Car,TC,TD,2,E3,chinh,co,PL,[R-LQK-06] kích thước: l điểm 4.19>3.62
+1,L3,s02f31,3049,Car,TC,TD,2,E2,chinh,co,PL,[R-LQK-04] đáy lơ lửng 0.34 m so với mặt đường (view bên)
+1,L3,s02f12,3030,Car,TC,TA,3,E7,chinh,co,PL,[R-LQK-07] tâm lệch 0.33 m so với cụm điểm (view trên)
+1,L3,s02f12,3072,Pedestrian,TC,TA,3,E7,chinh,co,K1,[R-LQK-07] tâm lệch 0.34 m so với cụm điểm (view trên)
+1,L3,s01f20,3005,Car,TC,TA,3,E7,chinh,co,PL,[R-LQK-07] tâm lệch 0.30 m so với cụm điểm (view trên)
+1,L3,s01f20,3007,Car,TC,TA,3,E7,chinh,co,PL,[R-LQK-07] tâm lệch 0.42 m so với cụm điểm (view trên)
+1,L3,s01f20,3011,Car,TC,TA,3,E8,nhe,co,PL,"[R-LQK-01] bị che 100% góc nhìn, chỉ 27 điểm; occluded 0→1"
+1,L3,s01f52,3015,Car,TC,TA,3,E7,chinh,co,PL,[R-LQK-07] tâm lệch 0.36 m so với cụm điểm (view trên)
+1,L3,s01f52,3019,Car,TC,TA,3,E7,chinh,co,PL,[R-LQK-07] tâm lệch 0.37 m so với cụm điểm (view trên)
+1,L3,s01f52,3027,Car,TC,TA,3,E8,nhe,co,PL,"[R-LQK-01] bị che 100% góc nhìn, chỉ 28 điểm; occluded 0→1"
+1,L3,s03f32,3073,Pedestrian,TC,TA,3,E5,chinh,co,T,[R-LQK-02] Pedestrian 11 điểm ở 41.8 m chưa có hộp (score PP 0.41)
+1,L3,s04f36,3068,Car,TC,TA,3,E7,chinh,co,PL,[R-LQK-07] tâm lệch 0.33 m so với cụm điểm (view trên)
+1,L3,s02f31,3049,Car,TC,TA,3,E3,chinh,co,K1,[R-LQK-06] kích thước: w điểm 1.83>1.59
+1,L3,s02f31,3074,Pedestrian,TC,TA,3,E5,chinh,co,T,[R-LQK-02] Pedestrian 22 điểm ở 37.8 m chưa có hộp (score PP 0.49)
+1,L3,s02f31,3075,Pedestrian,TC,TA,3,E5,chinh,co,T,[R-LQK-02] Pedestrian 14 điểm ở 47.5 m chưa có hộp (score PP 0.45)
+1,L4,s03f54,4030,Car,TD,TA,2,E3,chinh,co,PL,[R-LQK-06] kích thước: l điểm 4.83>4.07
+1,L4,s02f07,4017,Car,TD,TA,2,E3,chinh,co,T,[R-LQK-06] kích thước: l điểm 4.48>3.69
+1,L4,s02f07,4013,Car,TD,TA,2,E2,chinh,co,PL,[R-LQK-04] đáy chìm 0.41 m so với mặt đường (view bên)
+1,L4,s05f05,4066,Car,TD,TA,2,E3,chinh,co,PL,[R-LQK-06] kích thước: l điểm 4.47>3.75
+1,L4,s05f05,4066,Car,TD,TA,2,E2,chinh,co,PL,[R-LQK-04] đáy chìm 0.39 m so với mặt đường (view bên)
+1,L4,s05f05,4068,Cyclist,TD,TA,2,E2,chinh,co,PL,[R-LQK-04] đáy chìm 0.31 m so với mặt đường (view bên)
+1,L4,s03f56,4042,Car,TD,TA,2,E3,chinh,co,PL,[R-LQK-06] kích thước: l điểm 4.94>4.21
+1,L4,s04f52,4048,Car,TD,TA,2,E2,chinh,co,PL,[R-LQK-04] đáy chìm 0.37 m so với mặt đường (view bên)
+1,L4,s03f54,4025,Car,TD,TB,3,E6,chinh,co,PL,"[R-LQK-02] hộp ma: bụi cây, đỉnh điểm 1,33 m, camera không thấy nóc xe"
+1,L4,s03f54,4030,Car,TD,TB,3,E6,chinh,co,PL,"[R-LQK-02] hộp ma: bụi cây, đỉnh điểm 1,18 m"
+1,L4,s03f54,4032,Car,TD,TB,3,E6,chinh,co,PL,"[R-LQK-02] hộp ma: cây sau hàng rào, không thấy xe"
+1,L4,s02f07,4007,Car,TD,TB,3,E7,chinh,co,PL,[R-LQK-07] tâm lệch 0.32 m so với cụm điểm (view trên)
+1,L4,s02f07,4010,Car,TD,TB,3,E8,nhe,co,PL,"[R-LQK-01] bị che 100% góc nhìn, chỉ 29 điểm; occluded 0→1"
+1,L4,s05f05,4055,Car,TD,TB,3,E6,chinh,co,PL,"[R-LQK-02] hộp ma: bụi cây, đỉnh điểm 1,35 m, camera không thấy nóc xe"
+1,L4,s05f05,4062,Car,TD,TB,3,E6,chinh,co,PL,"[R-LQK-02] hộp ma: bụi cây, đỉnh điểm 0,46 m"
+1,L4,s05f05,4066,Car,TD,TB,3,E7,chinh,co,K1,[R-LQK-07] tâm lệch 0.41 m so với cụm điểm (view trên)
+1,L4,s05f05,4072,Car,TD,TB,3,E8,nhe,co,PL,"[R-LQK-01] bị che 100% góc nhìn, chỉ 10 điểm; occluded 0→1"
+1,L4,s03f56,4042,Car,TD,TB,3,E6,chinh,co,PL,"[R-LQK-02] hộp ma: bụi cây, đỉnh điểm 1,17 m"
+1,L4,s04f52,4049,Car,TD,TB,3,E1,nang,co,PL,"[R-LQK-03] ngược đầu: camera thấy đuôi xe đỏ (đèn hậu), hộp chỉ về phía camera"
+1,L4,s04f52,4048,Car,TD,TB,3,E7,chinh,co,K1,[R-LQK-07] tâm lệch 0.32 m so với cụm điểm (view trên)
+1,L4,s04f52,4049,Car,TD,TB,3,E7,chinh,co,PL,[R-LQK-07] tâm lệch 0.46 m so với cụm điểm (view trên)
+1,L4,s04f52,4086,Pedestrian,TD,TB,3,E5,chinh,co,T,[R-LQK-02] Pedestrian 13 điểm ở 35.5 m chưa có hộp (score PP 0.49)
+1,L4,s05f06,4077,Car,TD,TB,3,E6,chinh,co,PL,"[R-LQK-02] hộp ma: bụi cây, đỉnh điểm 1,25 m, camera không thấy nóc xe"
+1,L4,s05f06,4074,Car,TD,TB,3,E7,chinh,co,PL,[R-LQK-07] tâm lệch 0.33 m so với cụm điểm (view trên)
+1,L4,s05f06,4085,Car,TD,TB,3,E7,chinh,co,PL,[R-LQK-07] tâm lệch 0.37 m so với cụm điểm (view trên)
